@@ -13,14 +13,8 @@
     * cdn.jsdelivr.net yes auto auto
     * code.jquery.com yes auto auto
 
-### Other video websites
-    * mystream.to yes yes yes
-    
-    * sibnet.ru auto yes auto
-    * video.sibnet.ru yes auto yes
-
-    * ok.ru yes yes yes
-    * mycdn.me yes yes auto
-
 ### FANDOM/Wikia
     fandom.com wikia.nocookie.net yes auto auto
+
+# Other lists
+* https://pastebin.com/zZhzBmY3 by EstherMoellman (mostly for videos)
