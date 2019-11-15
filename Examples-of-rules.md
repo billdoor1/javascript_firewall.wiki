@@ -18,3 +18,5 @@
 
 # Other lists
 * https://pastebin.com/zZhzBmY3 by EstherMoellman (mostly for videos)
+
+Topic to share lists: https://github.com/billdoor1/javascript_firewall/issues/2
